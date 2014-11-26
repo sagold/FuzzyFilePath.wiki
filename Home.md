@@ -1,6 +1,6 @@
 Details on adjusting FuzzyFilePaths. Current duplicate from README
 
-## Gettings started
+## Getting started
 
 ### completions are not suggested
 
