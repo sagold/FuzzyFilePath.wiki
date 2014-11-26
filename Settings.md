@@ -1,5 +1,3 @@
-### <a name="configuration_settings">Settings</a>
-
 ##### `project_directory`:String
 Set project directory for completions ot a sub folder in sublime project folder. This will deny any caching or
 completion of folders outside this folder.
