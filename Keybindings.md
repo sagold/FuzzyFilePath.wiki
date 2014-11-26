@@ -1,5 +1,3 @@
-### <a name="configuration_keybindings">Keybindings</a>
-
 In addition to automatic filepath suggestions, keybindings may be set to trigger filepath completions, independent of
 the current scope. While scope rules will be applied
 
