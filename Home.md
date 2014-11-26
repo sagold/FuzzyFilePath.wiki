@@ -1,5 +1,7 @@
 Details on adjusting FuzzyFilePaths. Current duplicate from README
 
+## Gettings started
+
 ### completions are not suggested
 
 Assuming no errors are logged on console, add a minimum scope rule as first item in settings.scopes. Go to
