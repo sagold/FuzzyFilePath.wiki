@@ -1,1 +1,2 @@
-Welcome to the FuzzyFilePath wiki!
+Details on adjusting FuzzyFilePaths. Current duplicate from README
+
