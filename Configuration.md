@@ -1,5 +1,3 @@
-## Configuration
-
 ### <a name="configuration_settings">Settings</a>
 
 ##### `project_directory`:String
