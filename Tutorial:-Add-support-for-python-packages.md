@@ -4,7 +4,7 @@ Having a folder opened in Sublime, press `alt+super+p` in an opened python file.
 current scope at your cursor. On an empty line it should print something like *source.python*. In
 *FuzzyFilePath Settings* we create a new trigger by adding an object to *"scopes"* array and tell FuzzyFilePath to use
 this trigger if the current scope contains *.python*. Remember to escape regex characters using double backslashes:
-```
+```js
 "scopes": [
 	{
 		"scope": "\\.python"
@@ -14,7 +14,7 @@ this trigger if the current scope contains *.python*. Remember to escape regex c
 
 Using the force auto completion command, i.e. `ctrl+shift+space`, will show all files within the current project that
 have a valid file extensions. File extensions are searched within all triggers given in the scopes array. To restrict proposed paths to python files, add the attribute `extensions` in the settings:
-```
+```js
 	{
 		"scope": "\\.python",
 		"extensions": ["py"]
@@ -22,7 +22,7 @@ have a valid file extensions. File extensions are searched within all triggers g
 ```
 
 To enable auto completion, set attribute `auto` to true:
-```
+```js
 	{
 		"scope": "\\.python",
 		"extensions": ["py"],
@@ -35,7 +35,7 @@ This will always query filepaths while typing, thus we must restrict auto comple
 > *If you are using Sublime build 3073 or later:* on a line like `from FuzzyFilePath.project.ProjectManager import ProjectManager`, place the cursor on the import path and use the command *ffp_show_context*. To call the command, add `{ "keys": ["alt+y"], "command": "ffp_show_context" }` to your keybindings. This will show the current context and its retrieved variables.
 
 In this case the value `prefix` is set to **from**:
-```
+```js
 	{
 		"scope": "\\.python",
 		"extensions": ["py"],
@@ -46,7 +46,7 @@ In this case the value `prefix` is set to **from**:
 
 Now filepaths are only proposed if the string *from* is before the current edited string. Filepaths are still inserted
 relative, but we require absolute paths, thus set attribute `relative` to false:
-```
+```js
 	{
 		"scope": "\\.python",
 		"extensions": ["py"],
@@ -58,7 +58,7 @@ relative, but we require absolute paths, thus set attribute `relative` to false:
 
 Inserting a file will print something like `from /project/ProjectManager.py`. But our import should look like
 `from project.ProjectManager`. Using regex tupels, the path maybe cleaned up after insertion:
-```
+```js
 	{
 		"scope": "\\.python",
 		"extensions": ["py"],
@@ -75,6 +75,7 @@ Inserting a file will print something like `from /project/ProjectManager.py`. Bu
 
 This will insert the above path as `from project.ProjectManager`. In case of Sublime Text Plugins, packages start with
 its name, like `FuzzyFilePath`. Adding this *trigger* to project settings and adjusting the replacements to:
+```js
 {
 	"scope": "\\.python",
 	"extensions": ["py"],
@@ -87,6 +88,7 @@ its name, like `FuzzyFilePath`. Adding this *trigger* to project settings and ad
 		["^(.*)\\.py$", "FuzzyFilePath.\\1"], // add package file
 	]
 }
+```
 
 will insert local paths only and prefix them with the project's package name, i.e.
 `from FuzzyFilePath.project.ProjectManager`
