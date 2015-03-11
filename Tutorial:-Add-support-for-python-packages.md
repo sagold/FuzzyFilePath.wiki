@@ -1,4 +1,4 @@
-**Setup a trigger to be used on Python syntax files**
+> This example will create a FuzzyFilePath trigger to autocomplete Python package imports
 
 Having a folder opened in Sublime, press `alt+super+p` in an opened python file. At the bottom (status bar) you see the
 current scope at your cursor. On an empty line it should print something like *source.python*. In
