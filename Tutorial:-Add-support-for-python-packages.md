@@ -13,8 +13,7 @@ this trigger if the current scope contains *.python*. Remember to escape regex c
 ```
 
 Using the force auto completion command, i.e. `ctrl+shift+space`, will show all files within the current project that
-have a valid file extensions. File extensions are searched within all triggers given in the scopes array. To restrict
-proposed paths to python files, add the attribute `extensions` in the settings:
+have a valid file extensions. File extensions are searched within all triggers given in the scopes array. To restrict proposed paths to python files, add the attribute `extensions` in the settings:
 ```
 	{
 		"scope": "\\.python",
@@ -33,12 +32,9 @@ To enable auto completion, set attribute `auto` to true:
 
 This will always query filepaths while typing, thus we must restrict auto completions to a specific context.
 
-> *If you are using Sublime build 3073 or later:* on a line like `from FuzzyFilePath.project.ProjectManager import
-> ProjectManager`, place the cursor on the import path and use the command *ffp_show_context*. To call the command,
-> add `{ "keys": ["alt+y"], "command": "ffp_show_context" }` to your keybindings. This will show the current context
-> and its retrieved variables.
+> *If you are using Sublime build 3073 or later:* on a line like `from FuzzyFilePath.project.ProjectManager import ProjectManager`, place the cursor on the import path and use the command *ffp_show_context*. To call the command, add `{ "keys": ["alt+y"], "command": "ffp_show_context" }` to your keybindings. This will show the current context and its retrieved variables.
 
-In this case the value **prefix** is set to **from**. Adding property *prefix* to the trigger:
+In this case the value `prefix` is set to **from**:
 ```
 	{
 		"scope": "\\.python",
