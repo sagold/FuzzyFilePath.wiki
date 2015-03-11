@@ -3,7 +3,7 @@
 Having a folder opened in Sublime, press `alt+super+p` in an opened python file. At the bottom (status bar) you see the
 current scope at your cursor. On an empty line it should print something like *source.python*. In
 *FuzzyFilePath Settings* we create a new trigger by adding an object to *"scopes"* array and tell FuzzyFilePath to use
-this trigger if the current scope contains *.python*. Remember to escape regex characters using *\\*:
+this trigger if the current scope contains *.python*. Remember to escape regex characters using double backslashes:
 ```
 "scopes": [
 	{
