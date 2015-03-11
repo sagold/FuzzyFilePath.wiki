@@ -2,6 +2,10 @@ Details on adjusting FuzzyFilePaths. Current duplicate from README
 
 ## Getting started
 
+- Follow the [tutorial](https://github.com/sagold/FuzzyFilePath/wiki/Tutorial:-Add-support-for-python-packages) to customize your filepath completions.
+- Check [settings](https://github.com/sagold/FuzzyFilePath/wiki/Settings) for a detailed description of FuzzyFilePath customization options
+- [Ask a question or post a bug](https://github.com/sagold/FuzzyFilePath/issues)
+
 ### completions are not suggested
 
 Assuming no errors are logged on console, add a minimum scope rule as first item in settings.scopes. Go to
