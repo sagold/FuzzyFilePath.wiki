@@ -1,5 +1,3 @@
-Details on adjusting FuzzyFilePaths. Current duplicate from README
-
 ## Getting started
 
 - Follow the [tutorial](https://github.com/sagold/FuzzyFilePath/wiki/Tutorial:-Add-support-for-python-packages) to customize your filepath completions.
