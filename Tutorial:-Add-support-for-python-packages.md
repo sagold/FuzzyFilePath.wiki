@@ -80,7 +80,7 @@ its name, like `FuzzyFilePath`. Adding this *trigger* to project settings and ad
 	"scope": "\\.python",
 	"extensions": ["py"],
 	"auto": true,
-	"prefix": ["from"]
+	"prefix": ["from"],
 	"relative": false,
 	"replace_on_insert": [
 		["^\\/", ""], // remove first slash
