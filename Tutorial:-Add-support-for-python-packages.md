@@ -51,7 +51,7 @@ relative, but we require absolute paths, thus set attribute `relative` to false:
 		"scope": "\\.python",
 		"extensions": ["py"],
 		"auto": true,
-		"prefix": ["from"]
+		"prefix": ["from"],
 		"relative": false
 	}
 ```
@@ -63,7 +63,7 @@ Inserting a file will print something like `from /project/ProjectManager.py`. Bu
 		"scope": "\\.python",
 		"extensions": ["py"],
 		"auto": true,
-		"prefix": ["from"]
+		"prefix": ["from"],
 		"relative": false,
 		"replace_on_insert": [
 			["^\\/", ""], // remove first slash
